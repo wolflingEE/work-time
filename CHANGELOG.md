@@ -1,3 +1,25 @@
+# Work Time 1.5.1
+
+2026-12-02
+
+## Русский
+
+- Добавлена норвежская крона (NOK).
+
+## Eesti
+
+- Lisatud on Norra kroon (NOK).
+
+## English
+
+- Added the Norwegian krone (NOK).
+
+## Українська
+
+- Додано норвезьку крону (NOK).
+
+---
+
 # Work Time 1.5.0
 
 2026-11-25
