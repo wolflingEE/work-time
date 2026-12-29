@@ -134,6 +134,7 @@ details p { color: var(--muted); margin-bottom: 0; padding-inline-start: 17px; }
 .release-list time { color: var(--muted); font: var(--font-small)/1.5 var(--font-mono); }
 .release-list ul { margin-bottom: 0; padding-inline-start: 20px; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: 14px; }
+.donation-actions { flex-flow: column nowrap; width: fit-content; max-width: 100%; }
 .donation-qr { width: 168px; max-width: 100%; height: auto; }
 .share-card { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--space-4); }
 .share-card img { width: 86px; height: 86px; border-radius: var(--radius-control); }
